@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_recipe.dir/tests/test_recipe.cpp.o -o test_recipe  libcheckstore_core.a /usr/lib/x86_64-linux-gnu/libcrypto.so 

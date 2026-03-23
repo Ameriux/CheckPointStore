@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcheckstore_core.a CMakeFiles/checkstore_core.dir/src/core/Common.cpp.o CMakeFiles/checkstore_core.dir/src/core/SafetensorsParser.cpp.o CMakeFiles/checkstore_core.dir/src/core/Recipe.cpp.o CMakeFiles/checkstore_core.dir/src/core/MetadataStore.cpp.o CMakeFiles/checkstore_core.dir/src/core/StorageEngine.cpp.o CMakeFiles/checkstore_core.dir/src/core/CompressionEngine.cpp.o CMakeFiles/checkstore_core.dir/src/core/CheckpointManager.cpp.o
+/usr/bin/ranlib libcheckstore_core.a

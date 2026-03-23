@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_safetensors_parser.dir/tests/test_safetensors_parser.cpp.o -o test_safetensors_parser  libcheckstore_core.a /usr/lib/x86_64-linux-gnu/libcrypto.so 

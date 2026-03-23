@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_storage_engine.dir/tests/test_storage_engine.cpp.o -o test_storage_engine  libcheckstore_core.a /usr/lib/x86_64-linux-gnu/libcrypto.so 

@@ -1,0 +1,140 @@
+[
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/main.cpp.o -c /home/public/ZZX/CheckPointStore/main.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/main.cpp",
+  "output": "CMakeFiles/checkstore.dir/main.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/Common.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/Common.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/Common.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/Common.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/SafetensorsParser.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/SafetensorsParser.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/SafetensorsParser.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/SafetensorsParser.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/Recipe.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/Recipe.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/Recipe.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/Recipe.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/MetadataStore.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/MetadataStore.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/MetadataStore.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/MetadataStore.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/StorageEngine.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/StorageEngine.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/StorageEngine.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/StorageEngine.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/CompressionEngine.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/CompressionEngine.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/CompressionEngine.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/CompressionEngine.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/core/CheckpointManager.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/CheckpointManager.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/CheckpointManager.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/core/CheckpointManager.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore.dir/src/cli/CLI.cpp.o -c /home/public/ZZX/CheckPointStore/src/cli/CLI.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/cli/CLI.cpp",
+  "output": "CMakeFiles/checkstore.dir/src/cli/CLI.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/Common.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/Common.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/Common.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/Common.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/SafetensorsParser.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/SafetensorsParser.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/SafetensorsParser.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/SafetensorsParser.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/Recipe.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/Recipe.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/Recipe.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/Recipe.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/MetadataStore.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/MetadataStore.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/MetadataStore.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/MetadataStore.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/StorageEngine.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/StorageEngine.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/StorageEngine.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/StorageEngine.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/CompressionEngine.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/CompressionEngine.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/CompressionEngine.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/CompressionEngine.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/checkstore_core.dir/src/core/CheckpointManager.cpp.o -c /home/public/ZZX/CheckPointStore/src/core/CheckpointManager.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/src/core/CheckpointManager.cpp",
+  "output": "CMakeFiles/checkstore_core.dir/src/core/CheckpointManager.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_common.dir/tests/test_common.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_common.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_common.cpp",
+  "output": "CMakeFiles/test_common.dir/tests/test_common.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++ -DTEST_DATA_DIR=\\\"/home/public/ZZX/CheckPointStore/tests/testdata\\\" -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_safetensors_parser.dir/tests/test_safetensors_parser.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_safetensors_parser.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_safetensors_parser.cpp",
+  "output": "CMakeFiles/test_safetensors_parser.dir/tests/test_safetensors_parser.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_recipe.dir/tests/test_recipe.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_recipe.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_recipe.cpp",
+  "output": "CMakeFiles/test_recipe.dir/tests/test_recipe.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_storage_engine.dir/tests/test_storage_engine.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_storage_engine.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_storage_engine.cpp",
+  "output": "CMakeFiles/test_storage_engine.dir/tests/test_storage_engine.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_metadata_store.dir/tests/test_metadata_store.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_metadata_store.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_metadata_store.cpp",
+  "output": "CMakeFiles/test_metadata_store.dir/tests/test_metadata_store.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++  -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_compression_engine.dir/tests/test_compression_engine.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_compression_engine.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_compression_engine.cpp",
+  "output": "CMakeFiles/test_compression_engine.dir/tests/test_compression_engine.cpp.o"
+},
+{
+  "directory": "/home/public/ZZX/CheckPointStore/build",
+  "command": "/usr/bin/c++ -DTEST_DATA_DIR=\\\"/home/public/ZZX/CheckPointStore/tests/testdata\\\" -I/home/public/ZZX/CheckPointStore/include -I/home/public/ZZX/CheckPointStore/build/_deps/json-src/include -std=gnu++17 -o CMakeFiles/test_checkpoint_manager.dir/tests/test_checkpoint_manager.cpp.o -c /home/public/ZZX/CheckPointStore/tests/test_checkpoint_manager.cpp",
+  "file": "/home/public/ZZX/CheckPointStore/tests/test_checkpoint_manager.cpp",
+  "output": "CMakeFiles/test_checkpoint_manager.dir/tests/test_checkpoint_manager.cpp.o"
+}
+]
